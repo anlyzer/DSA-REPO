@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
@@ -17,29 +17,31 @@
 | --- | ---: |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 2 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| String | 2 | 50% |
-| Hash Table | 1 | 25% |
-| Math | 1 | 25% |
-| Prefix Sum | 1 | 25% |
-| Simulation | 1 | 25% |
-| Two Pointers | 1 | 25% |
+| Array | 3 | 60% |
+| Hash Table | 2 | 40% |
+| String | 2 | 40% |
+| Math | 1 | 20% |
+| Prefix Sum | 1 | 20% |
+| Simulation | 1 | 20% |
+| Sorting | 1 | 20% |
+| Two Pointers | 1 | 20% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
-| [Hash Table](Topics/hash-table/) | 1 |
+| [Array](Topics/array/) | 3 |
+| [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
+| [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
