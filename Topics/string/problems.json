@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T05:39:07.626Z",
+  "updatedAt": "2027-01-01T09:18:15.376Z",
   "problems": [
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0344-reverse-string.py",
+          "path": "0344-reverse-string/0344-reverse-string.py",
+          "sha": "5f5f55563ac3c8c51eb91c3302b6068a26d8e5bc",
+          "lastSyncedAt": "2027-01-01T09:18:15.376Z"
+        }
+      ]
+    },
     {
       "frontendId": "412",
       "title": "Fizz Buzz",
